@@ -2,7 +2,9 @@
 
 [Play Aerie](https://gokayfem.github.io/aerie-flight/)
 
-Fly from the pine forest to Elderwood through seven regions. Steer with the arrow keys or WASD, flap with Space, and hold Shift for fast flight. On touch screens, drag to steer and use the flight buttons. Open the camera with C.
+Fly from the pine forest to Elderwood through seven regions. Drag with the mouse or steer with the arrow keys or WASD, flap with Space, and hold Shift for fast flight. On touch screens, drag to steer and use the flight buttons. Open the camera with C.
+
+Choose **Controls → Invert mouse Y** or press **Esc** during flight to change mouse pitch. Drag up to climb by default, or turn inversion on to pull down to climb. The browser remembers your choice. Keyboard, touch and camera controls stay the same.
 
 [Watch The Long Way Home](https://gokayfem.github.io/aerie-flight/?film=1)
 
