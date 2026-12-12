@@ -4,6 +4,10 @@
 
 Fly from the pine forest to Elderwood through seven regions. Steer with the arrow keys or WASD, flap with Space, and hold Shift for fast flight. On touch screens, drag to steer and use the flight buttons. Open the camera with C.
 
+[Watch The Long Way Home](https://gokayfem.github.io/aerie-flight/?film=1)
+
+The 12-minute film follows Nima and Pip from Sunlit Pines to Elderwood. Choose any of seven chapters in the player. Press Space to pause, use the left and right arrows to skip ten seconds, or press Esc to return to the game.
+
 The game runs in a WebGL 2 browser. The standalone page includes its textures, models, music and shader code.
 
 ## Credits
