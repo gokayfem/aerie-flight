@@ -9,6 +9,14 @@ async function test(browser) {
   page.setDefaultTimeout(15000);
   const errors = [];
   page.on('pageerror', err => errors.push(err.message));
+  await page.addInitScript(() => {
+    const pad = {
+      connected: true, mapping: 'standard', axes: [0, 0],
+      buttons: Array.from({ length: 16 }, () => ({ pressed: false }))
+    };
+    window.testPad = pad;
+    Object.defineProperty(navigator, 'getGamepads', { value: () => [null, pad] });
+  });
   await page.goto(process.argv[2] || pathToFileURL(path.resolve(__dirname, '../index.html')).href);
   const ready = () => page.locator('#loading').waitFor({ state: 'hidden', timeout: 60000 });
   const invert = page.getByRole('button', { name: /invert mouse/i });
@@ -62,6 +70,44 @@ async function test(browser) {
   await page.keyboard.press('Escape');
   await invert.click();
   assert.equal(await invert.getAttribute('aria-pressed'), 'false');
+  const joystick = page.getByRole('button', { name: /invert joystick/i });
+  assert.equal(await joystick.count(), 1, 'Missing joystick setting');
+  assert.equal(await joystick.getAttribute('aria-pressed'), 'false');
+  await joystick.click();
+  await page.reload();
+  await ready();
+  await page.click('#controls');
+  assert.equal(await joystick.getAttribute('aria-pressed'), 'true');
+  assert.equal(await invert.getAttribute('aria-pressed'), 'false');
+  await page.click('#resume');
+  await touch('touchStart', 260);
+  await touch('touchMove', 340);
+  await state('Climb');
+  await touch('touchEnd');
+  await state('Glide');
+  await drag('Dive');
+  const axis = y => page.evaluate(y => window.testPad.axes[1] = y, y);
+  const button = (i, down) => page.evaluate(([i, down]) => {
+    window.testPad.buttons[i].pressed = down;
+  }, [i, down]);
+  await axis(1);
+  await state('Climb');
+  await axis(0);
+  await button(9, true);
+  await joystick.waitFor();
+  await button(9, false);
+  await joystick.click();
+  await page.click('#resume');
+  await axis(1);
+  await state('Dive');
+  await axis(0);
+  await button(7, true);
+  await state('Boost');
+  await button(7, false);
+  await button(0, true);
+  await state('Climb');
+  await button(0, false);
+  console.log('Joystick inversion, pause, boost and flap passed');
   assert.deepEqual(errors, []);
   console.log('PASS');
 }
