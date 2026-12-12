@@ -1,0 +1,11 @@
+# Aerie
+
+[Play Aerie](https://gokayfem.github.io/aerie-flight/)
+
+Fly from the pine forest to Elderwood through seven regions. Steer with the arrow keys or WASD, flap with Space, and hold Shift for fast flight. On touch screens, drag to steer and use the flight buttons. Open the camera with C.
+
+The game runs in a WebGL 2 browser. The standalone page includes its textures, models, music and shader code.
+
+## Credits
+
+Character meshes adapted from [Quaternius Universal Base Characters](https://quaternius.com/packs/universalbasecharacters) and material scans from [Poly Haven](https://polyhaven.com/) are CC0. Three.js, the Ashima Arts simplex noise function, and the Cinzel and EB Garamond fonts are distributed with their license notices in the game file.
