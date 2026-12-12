@@ -6,6 +6,8 @@ Fly from the pine forest to Elderwood through seven regions. Drag with the mouse
 
 Choose **Controls → Invert mouse Y** or press **Esc** during flight to change mouse pitch. Drag up to climb by default, or turn inversion on to pull down to climb. The browser remembers your choice. Keyboard, touch and camera controls stay the same.
 
+**Invert joystick Y** works independently for the touch stick and physical controllers. Turn it on to pull down to climb. On a standard gamepad, use the left stick to steer, A / × to flap, RT / R2 for fast flight and Start / Options to launch, pause or resume. Press a button with the game focused so the browser can detect the controller. Other joysticks use the first two axes and the first two buttons for flap and fast flight. Mappings may vary by device.
+
 [Watch The Long Way Home](https://gokayfem.github.io/aerie-flight/?film=1)
 
 The 12-minute film follows Nima and Pip from Sunlit Pines to Elderwood. Choose any of seven chapters in the player. Press Space to pause, use the left and right arrows to skip ten seconds, or press Esc to return to the game.
