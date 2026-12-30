@@ -17,3 +17,25 @@ The game runs in a WebGL 2 browser. The standalone page includes its textures, m
 ## Credits
 
 Character meshes adapted from [Quaternius Universal Base Characters](https://quaternius.com/packs/universalbasecharacters) and material scans from [Poly Haven](https://polyhaven.com/) are CC0. Three.js, the Ashima Arts simplex noise function, and the Cinzel and EB Garamond fonts are distributed with their license notices in the game file.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026aerieflight,
+  author       = {Gökay Aydoğan},
+  title        = {{Aerie}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/aerie-flight}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/aerie-flight}
+}
+```
+
+</details>
